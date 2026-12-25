@@ -1,0 +1,29 @@
+.box1{
+    display: flex;
+    border-bottom: 1px solid #69B99D;
+}
+.menu{
+    display: flex;
+    gap: 30px;
+    margin-left: 630px;
+}
+.box1-logo{
+    margin-top: 20px;
+    margin-left: 100px
+}
+.box1-p1{
+    color: #69B99D;
+    font-family: sans-serif;
+}
+.box1-p2{
+    font-family: sans-serif;
+}
+.box1-p3{
+    font-family: sans-serif;
+}
+.box1-p4{
+    font-family: sans-serif;
+}
+.box1-p5{
+    font-family: sans-serif;
+}
