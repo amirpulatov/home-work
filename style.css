@@ -141,3 +141,26 @@ span{
     color: #767676;
 
 }
+.box5-title{
+    font-size: 36px;
+    font-weight: 700;
+    font-family: sans-serif;
+    width: 481px;
+    margin: auto;
+    text-align: center;
+}
+.card2{
+    width: 400px;
+    box-shadow: 0 0 5px grey;
+    padding: 35px;
+}
+.cardtext{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.cardbox{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
