@@ -93,3 +93,51 @@ button:hover{
     font-size: 36px;
     font-weight: 700;
 }
+.box4-title{
+    font-family: sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    text-align: center;
+    padding-top: 100px;
+}
+.box4-text{
+    font-family: sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    text-align: center;
+}
+.box4{
+    height: 100vh;
+}
+span{
+    color: #69B99D;
+}
+.minibox1{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+.card1{
+    width: 230px;
+    box-shadow: 0 0 15px #00000014;
+    border-bottom: 5px solid #69B99D;
+    padding: 30px 40px;
+}
+.img1{
+    display: flex;
+    justify-content: center;
+}
+.txt1{
+    font-size: 24px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+}
+.txt2{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: #767676;
+
+}
