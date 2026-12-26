@@ -27,3 +27,69 @@
 .box1-p5{
     font-family: sans-serif;
 }
+.box2-title{
+    font-family: sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    margin-top: 100px;
+
+}
+.box2-text{
+    font-family: sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+
+    line-height: 25px;
+}
+button{
+    background-color: #69B99D;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+
+}
+button:hover{
+    background-color: white;
+    color: #69B99D;
+    border: 1px solid #69B99D;
+    cursor: pointer;
+}
+.box2-img{
+    display: flex;
+    justify-content: center;
+    margin-right: 50px;
+    margin-top: 170px;
+}
+.box2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 90px;
+    gap: 40px;
+}
+.box2-info{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+.box3{
+    display: flex;
+    gap: 70px;
+    margin-top: 50px;
+    justify-content: center;
+    align-items: center;
+}
+.box3-text{
+    line-height: normal;
+    font-family: sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+
+}
+.box3-title{
+    font-family: sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+}
